@@ -309,7 +309,6 @@ class UnlockViewModel : ViewModel() {
     private fun buildHeaders(reqBuilder: Request.Builder): Request.Builder {
         return reqBuilder
             .header("Accept", "application/json")
-            .header("Accept-Encoding", "gzip")
             .header("Connection", "Keep-Alive")
             .header("Content-Type", "application/json; charset=utf-8")
             .header("Cookie", cookie)
